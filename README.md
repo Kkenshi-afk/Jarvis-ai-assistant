@@ -4,7 +4,7 @@ Gercek zamanli goruntu asistani (kamera + ses + Gemini).
 
 ## Durum
 - [x] Asama 0: Kurulum, kamera, mikrofon, Gemini testleri
-- [ ] Asama 1: Goz
+- [x] Asama 1: Goz
 - [ ] Asama 2: Kulak ve agiz
 - [ ] Asama 3+: MVP, gercek zamanlilik, hafiza, arayuz
 
