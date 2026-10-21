@@ -18,3 +18,7 @@ SYSTEM_PROMPT = (
     "Kullanicinin kamerasindan gelen goruntuye bakarak "
     "Turkce, kisa ve dogal cevap ver."
 )
+
+# --- Ses ---
+VOICE = "tr-TR-AhmetNeural"   # Kadin ses icin: tr-TR-EmelNeural
+STT_MODEL = "small"           # Konusma tanima modeli: tiny < base < small < medium
