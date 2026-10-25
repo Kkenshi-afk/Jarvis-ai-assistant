@@ -20,7 +20,7 @@ SYSTEM_PROMPT = (
 )
 
 # --- Ses ---
-VOICE = "tr-TR-AhmetNeural"   # Kadin ses icin: tr-TR-EmelNeural
+VOICE = "tr-TR-EmelNeural"   # Kadin ses icin: tr-TR-EmelNeural
 STT_MODEL = "small"           # Konusma tanima modeli: tiny < base < small < medium
 
 # --- Ses kaydi ve tanima ---
