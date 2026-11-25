@@ -26,3 +26,13 @@ STT_MODEL = "small"           # Konusma tanima modeli: tiny < base < small < med
 # --- Ses kaydi ve tanima ---
 SAMPLE_RATE = 16000          # Whisper 16 kHz bekler
 STT_LANGUAGE = "tr"          # Tanima dili
+
+# --- Konusma gecmisi ---
+HISTORY_TURNS = 4            # Hatirlanacak son soru-cevap sayisi
+
+# --- Ag ---
+API_TIMEOUT_SEC = 30         # Gemini 30 sn icinde cevap vermezse hata ver
+
+# --- Yogunluk durumunda tekrar deneme ---
+RETRIES = 3                  # 503/429 gelirse kac kez denenecek
+FALLBACK_MODELS = []         # Ana model yogunsa denenecek yedek modeller
