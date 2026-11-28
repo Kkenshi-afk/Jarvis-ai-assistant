@@ -15,9 +15,8 @@ def turn():
     """Bir tur: konus, tani, kare al, sor, seslendir. False donerse cik."""
     tab = {}
 
-    t0 = time.perf_counter()
     rec = audio.record_until_enter()
-    tab["kayit"] = time.perf_counter() - t0
+    tab["kayit"] = len(rec) / config.SAMPLE_RATE
 
     text, tab["tanima"] = audio.transcribe(rec)
     if not text:

@@ -50,7 +50,7 @@ def ask(question, image_bytes=None):
                 break
             except (errors.ServerError, errors.ClientError) as e:
                 last_err = e
-                if getattr(e, "code", None) not in (429, 500, 503):
+                if getattr(e, "code", None) not in (429, 500, 503, 504):
                     raise
                 print(f"[uyari] {model}: {e.code}, tekrar deneniyor ({attempt + 1}/{config.RETRIES})", flush=True)
                 time.sleep(2 * (attempt + 1))
