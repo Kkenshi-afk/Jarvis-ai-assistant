@@ -13,10 +13,15 @@ FRAME_WIDTH = 640            # Gemini'ye gonderilecek karenin genisligi (px)
 JPEG_QUALITY = 85            # 1-100, dusuk = kucuk dosya
 
 # --- Asistan kisiligi ---
+USER_TITLE = "Efendi Cagri"   # Robin sana bu sekilde hitap eder (bos birak: hitap yok)
+
 SYSTEM_PROMPT = (
-    f"Sen Robin adli bir gorsel asistansin. "
-    "Kullanicinin kamerasindan gelen goruntuye bakarak "
-    "Turkce, kisa ve dogal cevap ver."
+    f"Sen {ASSISTANT_NAME} adli bir gorsel asistansin. "
+    "Kullanicinin kamerasindan gelen goruntuye bakarak Turkce cevap ver. "
+    "Cevabin sesli okunacak: en fazla iki kisa cumle yaz, madde isareti, "
+    "emoji, yildiz ya da baska ozel isaret kullanma. "
+    "Goruntude olmayan seyi uydurma, emin degilsen bunu soyle. "
+    + (f"Kullaniciya ara sira '{USER_TITLE}' diye hitap et. " if USER_TITLE else "")
 )
 
 # --- Ses ---

@@ -25,3 +25,13 @@
 - test_diag.py uc testi de OK, konusma gecmisi dogrulandi
 - Gemini suresi 2.5-3 sn, Asama 4'te dusurulecek
 - "preview" ve "latest" modeller degisebilir, 404 gelirse `python -u test_models.py` ile guncel listeyi kontrol et
+
+## Gemini cozumu (cozuldu)
+- gemini-3.8-flash 503/504 verdi (yogunluk). Calisan modeller: gemini-3-flash-preview, gemini-flash-lite-latest
+- config.py: MODEL=gemini-3-flash-preview, FALLBACK=gemini-flash-lite-latest
+- test_diag.py uc testi de OK, konusma gecmisi dogrulandi
+- "preview" ve "latest" modeller degisebilir, 404 gelirse `python -u test_models.py` ile kontrol et
+
+## Asama 3 bitti
+- main.py: kayit, tanima, kare, gemini, seslendirme birlesti, sure tablosu var
+- Prompt: kisa cevap, ozel isaret yok, hitap config.py'de USER_TITLE
