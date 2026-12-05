@@ -35,3 +35,9 @@
 ## Asama 3 bitti
 - main.py: kayit, tanima, kare, gemini, seslendirme birlesti, sure tablosu var
 - Prompt: kisa cevap, ozel isaret yok, hitap config.py'de USER_TITLE
+
+## Model secimi (test_speed.py, resimli istek)
+- gemini-3-flash-preview: 5.7 - 14.8 sn (dalgali, zaman asimina yakin)
+- gemini-flash-lite-latest: 4.7 - 5.7 sn (istikrarli)
+- Ana model: lite, yedek: 3-flash-preview, zaman asimi 25 sn
+- Asama 4'te hedef: streaming, kucuk kare, kamera acik tutma

@@ -4,7 +4,7 @@
 ASSISTANT_NAME = "Robin"
 
 # --- Model ---
-MODEL = "gemini-3-flash-preview"   # Model adi eskirse list_models.py ile guncelini bul
+MODEL = "gemini-flash-lite-latest"   # Model adi eskirse list_models.py ile guncelini bul
 
 # --- Kamera ---
 CAMERA_INDEX = 0             # Yanlis kamera acilirsa 1 yap
@@ -36,8 +36,8 @@ STT_LANGUAGE = "tr"          # Tanima dili
 HISTORY_TURNS = 4            # Hatirlanacak son soru-cevap sayisi
 
 # --- Ag ---
-API_TIMEOUT_SEC = 15         # Gemini 30 sn icinde cevap vermezse hata ver
+API_TIMEOUT_SEC = 25         # Gemini 30 sn icinde cevap vermezse hata ver
 
 # --- Yogunluk durumunda tekrar deneme ---
 RETRIES = 2                  # 503/429 gelirse kac kez denenecek
-FALLBACK_MODELS = ["gemini-flash-lite-latest"]         # Ana model yogunsa denenecek yedek modeller
+FALLBACK_MODELS = ["gemini-3-flash-preview"]         # Ana model yogunsa denenecek yedek modeller
