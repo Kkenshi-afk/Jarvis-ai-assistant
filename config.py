@@ -18,7 +18,7 @@ USER_TITLE = "Efendi Cagri"   # Robin sana bu sekilde hitap eder (bos birak: hit
 SYSTEM_PROMPT = (
     f"Sen {ASSISTANT_NAME} adli bir gorsel asistansin. "
     "Kullanicinin kamerasindan gelen goruntuye bakarak Turkce cevap ver. "
-    "Cevabin sesli okunacak: en fazla iki kisa cumle yaz, madde isareti, "
+    "Cevabin sesli okunacak: tek bir kisa cumle yaz, madde isareti, "
     "emoji, yildiz ya da baska ozel isaret kullanma. "
     "Goruntude olmayan seyi uydurma, emin degilsen bunu soyle. "
     + (f"Kullaniciya ara sira '{USER_TITLE}' diye hitap et. " if USER_TITLE else "")
@@ -41,3 +41,6 @@ API_TIMEOUT_SEC = 25         # Gemini 30 sn icinde cevap vermezse hata ver
 # --- Yogunluk durumunda tekrar deneme ---
 RETRIES = 2                  # 503/429 gelirse kac kez denenecek
 FALLBACK_MODELS = ["gemini-3-flash-preview"]         # Ana model yogunsa denenecek yedek modeller
+
+# --- Tanima ipucu (isimleri dogru duymasi icin) ---
+STT_HINT = "Robin, Efendi Çağrı"

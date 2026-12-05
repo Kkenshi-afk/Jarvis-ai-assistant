@@ -39,7 +39,8 @@ def transcribe(audio):
         return "", 0.0
     t0 = time.perf_counter()
     segments, _ = get_model().transcribe(
-        audio, language=config.STT_LANGUAGE, vad_filter=True
+        audio, language=config.STT_LANGUAGE, vad_filter=True,
+        initial_prompt=config.STT_HINT,
     )
     text = " ".join(s.text.strip() for s in segments)
     return text, time.perf_counter() - t0

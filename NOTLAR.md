@@ -41,3 +41,10 @@
 - gemini-flash-lite-latest: 4.7 - 5.7 sn (istikrarli)
 - Ana model: lite, yedek: 3-flash-preview, zaman asimi 25 sn
 - Asama 4'te hedef: streaming, kucuk kare, kamera acik tutma
+
+## Asama 3 bitti (main.py sesli uctan uca calisiyor)
+- Sure tablosu (lite): tanima 1.7, kare 1.8, gemini 1.7-3.9, uretim 3.3-3.5, ilk ses 8.7-10.7 sn
+- Darbogazlar: seslendirme, kamerayi her turda acmak, Gemini
+- Whisper "Robin"i "Ruben" duydu: STT_HINT eklendi
+- Prompt tek kisa cumleye indirildi
+- Asama 4: kamera acik, cumle cumle seslendirme, streaming, VAD
